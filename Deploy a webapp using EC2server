@@ -1,0 +1,4 @@
+Docker-EC2-WebApp
+├── Dockerfile
+├── index.html
+└── README.md
