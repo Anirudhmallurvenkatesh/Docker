@@ -1,0 +1,10 @@
+docker build
+docker images
+docker run
+docker ps
+docker ps -a
+docker stop
+docker rm
+docker rmi
+docker logs
+docker exec -it container bash
